@@ -1,0 +1,33 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Priority To-Do List</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav>
+      <h1>To-Do Manager</h1>
+    </nav>
+
+    <!-- To-Do Container -->
+    <div class="container">
+      <h2>MY To-Do List</h2>
+      <div class="task-input">
+        <input type="text" id="task" placeholder="Enter your task">
+        <div class="priority-options">
+          <label><input type="radio" name="priority" value="low" checked> Low</label>
+          <label><input type="radio" name="priority" value="medium"> Moderate</label>
+          <label><input type="radio" name="priority" value="high"> High</label>
+        </div>
+        <button onclick="addTask()">Add Task</button>
+      </div>
+      <ul id="taskList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
